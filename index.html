@@ -1,0 +1,1886 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ShopEase</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- css style -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- google fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+    <!-- FIRST SECTION -->
+    <div class="container-fluid  text-dark py-2 announcement-banner">
+        <div class="d-flex justify-content-between align-items-center flex-wrap px-4">
+            <!-- Left: Welcome / Message -->
+            <div class="fw-bold">
+                <span class="multiple-text"></span> — Nigeria’s trusted online store for gadgets, & accessories!
+            </div>
+
+            <!-- Right: Promo / CTA -->
+            <div class="flash-sale-banner animate-on-load">
+                🎉 <strong>Flash Sale:</strong> Save 20% on all Oraimo products today!
+                <a href="#deals" class="btn btn-dark btn-sm ms-2">Shop Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVBAR  -->
+    <nav class="navbar navbar-expand-lg navbar-dark px-3 sticky-top">
+        <div class="container-fluid">
+
+
+
+
+            <!-- Logo -->
+            <span class="navbar-brand mx-lg-0 mx-auto d-block text-center">
+                <img src="images/logo456.png" alt="ShopEasy Logo" width="120">
+            </span>
+            <!-- Toggle Button for Mobile -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Navbar Items: Right Side -->
+            <div class="collapse navbar-collapse justify-content-end" id="navMenu">
+                <ul class="navbar-nav align-items-lg-center gap-2">
+
+                    <!-- Categories Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="categoriesDropdown" role="button"
+                            data-bs-toggle="dropdown">
+                            <i class="fas fa-mobile-alt"></i> Categories
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="categoriesDropdown">
+                            <li><a class="dropdown-item" href="#">Electronics</a></li>
+                            <li><a class="dropdown-item" href="#">Fashion</a></li>
+                            <li><a class="dropdown-item" href="#">Home & Kitchen</a></li>
+                            <li><a class="dropdown-item" href="#">Beauty</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Search -->
+                    <li class="nav-item">
+                        <form class="d-flex">
+                            <input id="searchBox" class="form-control me-2" type="search"
+                                placeholder="Search products..." />
+                            <button class="btn btn-warning" type="submit"><i class="fas fa-search"></i></button>
+                        </form>
+                    </li>
+
+                    <!-- Account Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="accountDropdown" role="button"
+                            data-bs-toggle="dropdown">
+                            <i class="fas fa-user-circle"></i> Account
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="accountDropdown">
+                            <li><a class="dropdown-item" href="#">Login</a></li>
+                            <li><a class="dropdown-item" href="#">Register</a></li>
+                            <li><a class="dropdown-item" href="#">Orders</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Help Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="helpDropdown" role="button"
+                            data-bs-toggle="dropdown">
+                            <i class="fas fa-question-circle"></i> Help
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="helpDropdown">
+                            <li><a class="dropdown-item" href="#">FAQs</a></li>
+                            <li><a class="dropdown-item" href="#">Contact Us</a></li>
+                            <li><a class="dropdown-item" href="#">Live Chat</a></li>
+                        </ul>
+                    </li>
+
+                    <!-- Cart -->
+                    <li class="nav-item">
+                        <a class="btn btn-outline-light" href="#"><i class="fas fa-shopping-cart"></i>Cart</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- CAROUSEL SECTION -->
+    <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/carosel1.webp" class="d-block w-100" alt="..." style="height: 300px;">
+                <div class="carousel-caption d-none d-md-block text-dark">
+                    <h2>Hot Deal of the Day 🔥</h2>
+                    <h4>IPHONE16 PRO-MAX now ₦1,234,500 - limited offer!</h4>
+                </div>
+
+            </div>
+            <div class="carousel-item">
+                <img src="images/samsung.webp" class="d-block w-100" alt="..." style="height: 300px;">
+                <div class="carousel-caption d-none d-md-block text-dark">
+                    <h2>Hot Deal of the Day 🔥</h2>
+                    <h4>SAMSUNG S23 NOW ₦1,312,000 - limited offer!</h4>
+                </div>
+
+            </div>
+            <div class="carousel-item">
+                <img src="images/carousel3.webp" class="d-block w-100" alt="..." style="height: 300px;">
+                <div class="carousel-caption d-none d-md-block text-dark">
+                    <h2>Hot Deal of the Day 🔥</h2>
+                    <h4>GOOGLE PIXLE NOW ₦1,556,000 - limited offer!</h4>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- LIMITED PRODUCTS -->
+    <section class="deal-section">
+        <div class="container-fluid py-5">
+
+            <div id="limitedDealsCarousel" class="carousel slide" data-bs-interval="false">
+                <div class="carousel-inner">
+                    <h2 class="mb-0 text-dark"> Limited Product Deals</h2>
+                    <!-- Slide 1 -->
+                    <div class="carousel-item active">
+                        <div class="row row-cols-1 row-cols-md-6 g-2 justify-content-center">
+                            <!-- Product 1 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/headphone.jpg" class="card-img-top" alt="Wireless Headphones">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Wireless Headphones</h5>
+                                            <p class="text-warning fw-bold">₦9,999</p>
+                                            <p class="text-muted text-decoration-line-through">₦14,999</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 2 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/smart watch.jpg" class="card-img-top" alt="Smart Watch">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Smart Watch</h5>
+                                            <p class="text-warning fw-bold">₦11,400</p>
+                                            <p class="text-muted text-decoration-line-through">₦17,800</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 3 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/bluetoothspeakers-2048px-4702.jpg" class="card-img-top"
+                                            alt="Bluetooth Speaker">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Bluetooth Speaker</h5>
+                                            <p class="text-warning fw-bold">₦7,250</p>
+                                            <p class="text-muted text-decoration-line-through">₦10,500</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 4 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/powerbank.jpg" class="card-img-top" alt="Power Bank 20k">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Power Bank 20k</h5>
+                                            <p class="text-warning fw-bold">₦5,800</p>
+                                            <p class="text-muted text-decoration-line-through">₦9,900</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 5 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/smart fitness band.webp" class="card-img-top"
+                                            alt="Smart Fitness Band">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Smart Fitness Band</h5>
+                                            <p class="text-warning fw-bold">₦8,500</p>
+                                            <p class="text-muted text-decoration-line-through">₦13,200</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 6 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/mini projector.jpg" class="card-img-top" alt="Mini Projector">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Mini Projector</h5>
+                                            <p class="text-warning fw-bold">₦18,000</p>
+                                            <p class="text-muted text-decoration-line-through">₦25,000</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="carousel-item">
+                        <div class="row row-cols-1 row-cols-md-6 g-2 justify-content-center">
+                            <!-- Product 7 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/Wireless-Earbuds.jpg" class="card-img-top"
+                                            alt="Wireless Earbuds">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Wireless Earbuds</h5>
+                                            <p class="text-warning fw-bold">₦6,750</p>
+                                            <p class="text-muted text-decoration-line-through">₦10,000</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 8 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/gaming mouse.jpeg" class="card-img-top" alt="Gaming Mouse">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Gaming Mouse</h5>
+                                            <p class="text-warning fw-bold">₦8,990</p>
+                                            <p class="text-muted text-decoration-line-through">₦12,500</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 9 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/smart-plugs.webp" class="card-img-top" alt="Smart Home Plug">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Smart Home Plug</h5>
+                                            <p class="text-warning fw-bold">₦4,200</p>
+                                            <p class="text-muted text-decoration-line-through">₦6,800</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 10 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/usb c.webp" class="card-img-top" alt="USB-C Fast Charger">
+                                        <div class="card-body">
+                                            <h5 class="card-title">USB-C Fast Charger</h5>
+                                            <p class="text-warning fw-bold">₦3,500</p>
+                                            <p class="text-muted text-decoration-line-through">₦5,500</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 11 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/laptop.webp" class="card-img-top" alt="Laptop Cooling Pad">
+                                        <div class="card-body">
+                                            <h5 class="card-title">Laptop Cooling Pad</h5>
+                                            <p class="text-warning fw-bold">₦6,000</p>
+                                            <p class="text-muted text-decoration-line-through">₦9,000</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+
+                            <!-- Product 12 -->
+                            <div class="col">
+                                <a href="#" class="text-decoration-none text-dark">
+                                    <div class="card h-100 text-center">
+                                        <img src="images/desk lamp.jpeg" class="card-img-top" alt="LED Desk Lamp">
+                                        <div class="card-body">
+                                            <h5 class="card-title">LED Desk Lamp</h5>
+                                            <p class="text-warning fw-bold">₦4,800</p>
+                                            <p class="text-muted text-decoration-line-through">₦7,200</p>
+                                        </div>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-control-next" type="button" data-bs-target="#limitedDealsCarousel"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+    </section>
+
+    <!-- CATEGORY SHOPPING -->
+    <section class="shop-category py-5">
+        <div class="container-fluid">
+            <h2 class="mb-3 text-center text-light">Shop by Category</h2>
+            <div class="row row-cols-2 row-cols-md-4 g-2 text-center">
+
+                <!-- Phones -->
+                <div class="col">
+                    <a href="#" class="category-link position-relative d-block overflow-hidden">
+                        <div class="card h-100 shadow-sm category-card">
+                            <img src="images/phones.webp" class="card-img-top" alt="Phones">
+                            <div class="card-body">
+                                <h5 class="card-title">Phones and Gadgets</h5>
+                            </div>
+                            <div class="category-overlay d-flex align-items-center justify-content-center">
+                                <span>Shop Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Fashion -->
+                <div class="col">
+                    <a href="#" class="category-link position-relative d-block overflow-hidden">
+                        <div class="card h-100 shadow-sm category-card">
+                            <img src="images/fashion.webp" class="card-img-top" alt="Fashion">
+                            <div class="card-body">
+                                <h5 class="card-title">Clothings</h5>
+                            </div>
+                            <div class="category-overlay d-flex align-items-center justify-content-center">
+                                <span>Shop Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Home Appliances -->
+                <div class="col">
+                    <a href="#" class="category-link position-relative d-block overflow-hidden">
+                        <div class="card h-100 shadow-sm category-card">
+                            <img src="images/appliances.webp" class="card-img-top" alt="Home Appliances">
+                            <div class="card-body">
+                                <h5 class="card-title">Home Appliances</h5>
+                            </div>
+                            <div class="category-overlay d-flex align-items-center justify-content-center">
+                                <span>Shop Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Beauty -->
+                <div class="col">
+                    <a href="#" class="category-link position-relative d-block overflow-hidden">
+                        <div class="card h-100 shadow-sm category-card">
+                            <img src="images/makeup-cosmetics.webp" class="card-img-top" alt="Beauty">
+                            <div class="card-body">
+                                <h5 class="card-title">Beauty</h5>
+                            </div>
+                            <div class="category-overlay d-flex align-items-center justify-content-center">
+                                <span>Shop Now</span>
+                            </div>
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    
+
+    <!--  Black Friday Mega Sales Banner -->
+    <div class="container-fluid black-friday-banner">
+        <h1>🔥 Black Friday MEGA BLAST!</h1>
+        <p><strong>Up to 70% OFF</strong> on gadgets, wearables & accessories 🎉</p>
+        <p class="highlight"> Limited-time steals — once they’re gone, they’re *gone!*</p>
+        <div class="flash-action-row">
+            <div id="flash-timer">⏳ Time left: <span id="time-remaining"></span></div>
+            <a href="#flash-deals" class="btn-shop"> Grab Your Deal Now!</a>
+        </div>
+        <p class="trust-tagline"> Powered by ShopEase — Nigeria’s #1 trusted tech store</p>
+    </div>
+
+
+    <!-- OFFICIAL STORES -->
+    <section class="official-stores py-5">
+        <div class="container-fluid mb-4">
+            <h2 class="mb-4 text-center text-dark">Our Official Stores</h2>
+            <div class="row row-cols-2 row-cols-md-6 g-4 justify-content-center text-center">
+
+                <!-- Store 1 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/samsung logo.png" alt="Samsung" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Store 2 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/apple logo.jpeg" alt="Apple" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Store 3 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/xiaomi logo.webp" alt="Xiaomi" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Store 4 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/HP-Logo.jpg" alt="HP" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Store 5 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/tecno logo.png" alt="Tecno" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Store 6 -->
+                <div class="col">
+                    <a href="#" class="store-link">
+                        <div class="store-card shadow-sm">
+                            <img src="images/oraimo-logo.png" alt="Oraimo" class="img-fluid">
+                        </div>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- HP PRODUCTS  -->
+    <div class="container py-5 hp-offers text-white">
+        <h2 class="text-dark mb-4 text-center">🔥 Limited-Time Offers on HP Products</h2>
+        <div class="row g-4">
+
+            <!-- Product Card 1 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Pavilion 15.jpg" class="card-img-top" alt="HP Pavilion 15">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Pavilion 15</h5>
+                        <p class="card-text">₦285,000 <span
+                                class="text-decoration-line-through text-light">₦320,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 2 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Envy x360.webp" class="card-img-top" alt="HP Envy x360">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Envy x360</h5>
+                        <p class="card-text">₦395,000 <span
+                                class="text-decoration-line-through text-light">₦450,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 3 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP ProBook 450 G9.jpg" class="card-img-top" alt="HP ProBook 450 G9">
+                    <div class="card-body">
+                        <h5 class="card-title">HP ProBook 450 G9</h5>
+                        <p class="card-text">₦325,000 <span
+                                class="text-decoration-line-through text-light">₦370,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 4 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Spectre x360.jpeg" class="card-img-top" alt="HP Spectre x360">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Spectre x360</h5>
+                        <p class="card-text">₦520,000 <span
+                                class="text-decoration-line-through text-light">₦580,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 5 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP EliteBook 840 G8.webp" class="card-img-top" alt="HP EliteBook 840 G8">
+                    <div class="card-body">
+                        <h5 class="card-title">HP EliteBook 840 G8</h5>
+                        <p class="card-text">₦485,000 <span
+                                class="text-decoration-line-through text-light">₦530,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 6 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Notebook 15.webp" class="card-img-top" alt="HP Notebook 15">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Notebook 15</h5>
+                        <p class="card-text">₦235,000 <span
+                                class="text-decoration-line-through text-light">₦260,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 7 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP ZBook Firefly.jpg" class="card-img-top" alt="HP ZBook Firefly">
+                    <div class="card-body">
+                        <h5 class="card-title">HP ZBook Firefly</h5>
+                        <p class="card-text">₦680,000 <span
+                                class="text-decoration-line-through text-light">₦730,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 8 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Chromebook x360.avif" class="card-img-top" alt="HP Chromebook x360">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Chromebook x360</h5>
+                        <p class="card-text">₦195,000 <span
+                                class="text-decoration-line-through text-light">₦215,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Card 9 -->
+            <div class="col-md-4">
+                <div class="card bg-dark text-white h-100 shadow">
+                    <img src="images/HP Omen Gaming Laptop.webp" class="card-img-top" alt="HP Omen Gaming Laptop">
+                    <div class="card-body">
+                        <h5 class="card-title">HP Omen Gaming Laptop</h5>
+                        <p class="card-text">₦740,000 <span
+                                class="text-decoration-line-through text-light">₦790,000</span></p>
+                        <button class="btn btn-warning">Buy Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- FILTER SECTION -->
+    <section class="product-filter-section py-5 bg-light">
+        <div class="container">
+            <div class="row">
+
+                <!-- Filter Sidebar -->
+                <div class="col-md-4">
+                    <h3 class="mb-4"> Filter Products</h3>
+                    <form id="filterForm">
+
+                        <!-- Search -->
+                        <div class="mb-4">
+                            <input type="text" class="form-control" id="searchInput" placeholder="Search by name...">
+                        </div>
+
+                        <!-- Brand -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Brand</label>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-brand"
+                                    value="Samsung"> <label class="form-check-label">Samsung</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-brand"
+                                    value="Apple"> <label class="form-check-label">Apple</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-brand"
+                                    value="Xiaomi"> <label class="form-check-label">Xiaomi</label></div>
+                        </div>
+
+                        <!-- Price -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Price</label>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-price"
+                                    value="low"> <label class="form-check-label">Under ₦10,000</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-price"
+                                    value="mid"> <label class="form-check-label">₦10,000 – ₦50,000</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-price"
+                                    value="high"> <label class="form-check-label">Above ₦50,000</label></div>
+                        </div>
+
+                        <!-- Category -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Category</label>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-category"
+                                    value="phone"> <label class="form-check-label">Phones</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-category"
+                                    value="accessory"> <label class="form-check-label">Accessories</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-category"
+                                    value="wearable"> <label class="form-check-label">Wearables</label></div>
+                        </div>
+
+                        <!-- Rating -->
+                        <div class="mb-4">
+                            <label class="form-label fw-bold">Rating</label>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-rating"
+                                    value="4"> <label class="form-check-label">4 Stars & Up</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-rating"
+                                    value="3"> <label class="form-check-label">3 Stars & Up</label></div>
+                            <div class="form-check"><input type="checkbox" class="form-check-input filter-rating"
+                                    value="2"> <label class="form-check-label">2 Stars & Up</label></div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="col-md-8">
+                    <div class="row row-cols-1 row-cols-md-3 g-4" id="productGrid">
+
+                        <!-- Sample Product Card -->
+                        <div class="col product-card" data-brand="Samsung" data-price="mid" data-category="phone"
+                            data-rating="4" data-name="Samsung Galaxy A10">
+                            <div class="card h-100 text-center">
+                                <img src="images/samsung A10.webp" class="card-img-top" alt="Samsung Galaxy A10">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Galaxy A10</h5>
+                                    <p class="text-warning fw-bold">₦42,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦55,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 2 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="high" data-category="phone"
+                            data-rating="5" data-name="Samsung Galaxy S21">
+                            <div class="card h-100 text-center">
+                                <img src="images/samsung S21.jpg" class="card-img-top" alt="Samsung Galaxy S21">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Galaxy S21</h5>
+                                    <p class="text-warning fw-bold">₦145,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦180,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 3 -->
+                        <div class="col product-card" data-brand="Apple" data-price="high" data-category="phone"
+                            data-rating="4" data-name="iPhone 13 Pro">
+                            <div class="card h-100 text-center">
+                                <img src="images/iPhone13Pro.jpg" class="card-img-top" alt="iPhone 13 Pro">
+                                <div class="card-body">
+                                    <h5 class="card-title">iPhone 13 Pro</h5>
+                                    <p class="text-warning fw-bold">₦450,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦520,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 4 -->
+                        <div class="col product-card" data-brand="Apple" data-price="mid" data-category="accessory"
+                            data-rating="4" data-name="AirPods Pro">
+                            <div class="card h-100 text-center">
+                                <img src="images/airpod pro.jpg" class="card-img-top" alt="AirPods Pro">
+                                <div class="card-body">
+                                    <h5 class="card-title">AirPods Pro</h5>
+                                    <p class="text-warning fw-bold">₦48,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦60,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 5 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="low" data-category="accessory"
+                            data-rating="3" data-name="Xiaomi Wireless Earbuds">
+                            <div class="card h-100 text-center">
+                                <img src="images/xiaomi wireless airebuds.webp" class="card-img-top"
+                                    alt="Xiaomi Wireless Earbuds">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Wireless Earbuds</h5>
+                                    <p class="text-warning fw-bold">₦8,500</p>
+                                    <p class="text-muted text-decoration-line-through">₦11,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 6 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="mid" data-category="phone"
+                            data-rating="4" data-name="Redmi Note 10">
+                            <div class="card h-100 text-center">
+                                <img src="images/Redmi Note 10.webp" class="card-img-top" alt="Redmi Note 10">
+                                <div class="card-body">
+                                    <h5 class="card-title">Redmi Note 10</h5>
+                                    <p class="text-warning fw-bold">₦69,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦89,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 7 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="low" data-category="accessory"
+                            data-rating="2" data-name="Samsung Fast Charger">
+                            <div class="card h-100 text-center">
+                                <img src="images/Samsung Fast Charger.jpg" class="card-img-top"
+                                    alt="Samsung Fast Charger">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Fast Charger</h5>
+                                    <p class="text-warning fw-bold">₦6,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦9,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 8 -->
+                        <div class="col product-card" data-brand="Apple" data-price="low" data-category="accessory"
+                            data-rating="3" data-name="Apple Lightning Charger">
+                            <div class="card h-100 text-center">
+                                <img src="images/Apple Lightning Charger.jpeg" class="card-img-top"
+                                    alt="Apple Lightning Charger">
+                                <div class="card-body">
+                                    <h5 class="card-title">Apple Lightning Charger</h5>
+                                    <p class="text-warning fw-bold">₦9,200</p>
+                                    <p class="text-muted text-decoration-line-through">₦13,500</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 9 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="high" data-category="phone"
+                            data-rating="4" data-name="Xiaomi Mi 11 Pro">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Mi 11 Pro.webp" class="card-img-top" alt="Xiaomi Mi 11 Pro">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Mi 11 Pro</h5>
+                                    <p class="text-warning fw-bold">₦130,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦160,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 10 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="mid" data-category="wearable"
+                            data-rating="4" data-name="Samsung Galaxy Buds">
+                            <div class="card h-100 text-center">
+                                <img src="images/Samsung Galaxy Buds.webp" class="card-img-top"
+                                    alt="Samsung Galaxy Buds">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Galaxy Buds</h5>
+                                    <p class="text-warning fw-bold">₦35,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦49,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 11 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="mid" data-category="wearable"
+                            data-rating="3" data-name="Xiaomi Band 6">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Band 6.webp" class="card-img-top" alt="Xiaomi Band 6">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Band 6</h5>
+                                    <p class="text-warning fw-bold">₦14,500</p>
+                                    <p class="text-muted text-decoration-line-through">₦19,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 12 -->
+                        <div class="col product-card" data-brand="Apple" data-price="mid" data-category="wearable"
+                            data-rating="4" data-name="Apple Watch SE">
+                            <div class="card h-100 text-center">
+                                <img src="images/Apple Watch SE.png" class="card-img-top" alt="Apple Watch SE">
+                                <div class="card-body">
+                                    <h5 class="card-title">Apple Watch SE</h5>
+                                    <p class="text-warning fw-bold">₦95,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦125,000</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Card 13 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="mid" data-category="phone"
+                            data-rating="4" data-name="Samsung Galaxy A23">
+                            <div class="card h-100 text-center">
+                                <img src="images/Samsung Galaxy A23.webp" class="card-img-top" alt="Samsung Galaxy A23">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Galaxy A23</h5>
+                                    <p class="text-warning fw-bold">₦78,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦95,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 14 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="low" data-category="accessory"
+                            data-rating="3" data-name="Xiaomi Power Bank 10000mAh">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Power Bank 10k.webp" class="card-img-top"
+                                    alt="Xiaomi Power Bank">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Power Bank 10k</h5>
+                                    <p class="text-warning fw-bold">₦9,500</p>
+                                    <p class="text-muted text-decoration-line-through">₦13,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 15 -->
+                        <div class="col product-card" data-brand="Apple" data-price="high" data-category="wearable"
+                            data-rating="5" data-name="Apple Watch Series 7">
+                            <div class="card h-100 text-center">
+                                <img src="images/Apple Watch Series 7.jpg" class="card-img-top"
+                                    alt="Apple Watch Series 7">
+                                <div class="card-body">
+                                    <h5 class="card-title">Apple Watch Series 7</h5>
+                                    <p class="text-warning fw-bold">₦195,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦230,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 16 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="mid" data-category="accessory"
+                            data-rating="3" data-name="Samsung Wireless Charger">
+                            <div class="card h-100 text-center">
+                                <img src="images/Samsung Wireless Charger.jpg" class="card-img-top"
+                                    alt="Samsung Wireless Charger">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Wireless Charger</h5>
+                                    <p class="text-warning fw-bold">₦18,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦25,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 17 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="high" data-category="phone"
+                            data-rating="4" data-name="Xiaomi Poco X4 Pro">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Poco X4 Pro.jpg" class="card-img-top" alt="Xiaomi Poco X4 Pro">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Poco X4 Pro</h5>
+                                    <p class="text-warning fw-bold">₦152,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦185,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 18 -->
+                        <div class="col product-card" data-brand="Apple" data-price="low" data-category="accessory"
+                            data-rating="2" data-name="Apple USB-C Cable">
+                            <div class="card h-100 text-center">
+                                <img src="images/Apple USB-C Cable.jpeg" class="card-img-top" alt="Apple USB-C Cable">
+                                <div class="card-body">
+                                    <h5 class="card-title">Apple USB-C Cable</h5>
+                                    <p class="text-warning fw-bold">₦4,800</p>
+                                    <p class="text-muted text-decoration-line-through">₦6,500</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 19 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="high" data-category="wearable"
+                            data-rating="4" data-name="Samsung Galaxy Watch 5">
+                            <div class="card h-100 text-center">
+                                <img src="images/smart watch.jpg" class="card-img-top" alt="Samsung Galaxy Watch 5">
+                                <div class="card-body">
+                                    <h5 class="card-title">Galaxy Watch 5</h5>
+                                    <p class="text-warning fw-bold">₦165,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦190,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 20 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="mid" data-category="wearable"
+                            data-rating="3" data-name="Xiaomi Smart Band 7">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Smart Band 7.png" class="card-img-top"
+                                    alt="Xiaomi Smart Band 7">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Smart Band 7</h5>
+                                    <p class="text-warning fw-bold">₦15,500</p>
+                                    <p class="text-muted text-decoration-line-through">₦21,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 21 -->
+                        <div class="col product-card" data-brand="Apple" data-price="mid" data-category="phone"
+                            data-rating="5" data-name="iPhone SE 2022">
+                            <div class="card h-100 text-center">
+                                <img src="images/iPhone SE (2022).jpeg" class="card-img-top" alt="iPhone SE 2022">
+                                <div class="card-body">
+                                    <h5 class="card-title">iPhone SE (2022)</h5>
+                                    <p class="text-warning fw-bold">₦195,000</p>
+                                    <p class="text-muted text-decoration-line-through">₦250,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 22 -->
+                        <div class="col product-card" data-brand="Samsung" data-price="low" data-category="accessory"
+                            data-rating="2" data-name="Samsung Silicone Case">
+                            <div class="card h-100 text-center">
+                                <img src="images/Samsung Silicone Case.jpg" class="card-img-top"
+                                    alt="Samsung Silicone Case">
+                                <div class="card-body">
+                                    <h5 class="card-title">Samsung Silicone Case</h5>
+                                    <p class="text-warning fw-bold">₦3,200</p>
+                                    <p class="text-muted text-decoration-line-through">₦4,500</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 23 -->
+                        <div class="col product-card" data-brand="Xiaomi" data-price="mid" data-category="accessory"
+                            data-rating="3" data-name="Xiaomi Bluetooth Speaker">
+                            <div class="card h-100 text-center">
+                                <img src="images/Xiaomi Bluetooth Speaker.webp" class="card-img-top"
+                                    alt="Xiaomi Bluetooth Speaker">
+                                <div class="card-body">
+                                    <h5 class="card-title">Xiaomi Bluetooth Speaker</h5>
+                                    <p class="text-warning fw-bold">₦18,500</p>
+                                    <p class="text-muted text-decoration-line-through">₦26,000</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Card 24 -->
+                        <div class="col product-card" data-brand="Apple" data-price="low" data-category="accessory"
+                            data-rating="3" data-name="Apple MagSafe Wallet">
+                            <div class="card h-100 text-center">
+                                <img src="images/Apple MagSafe Wallet.webp" class="card-img-top"
+                                    alt="Apple MagSafe Wallet">
+                                <div class="card-body">
+                                    <h5 class="card-title">Apple MagSafe Wallet</h5>
+                                    <p class="text-warning fw-bold">₦8,800</p>
+                                    <p class="text-muted text-decoration-line-through">₦12,000</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DEAL OF THE DAY -->
+    <div class="container py-5 deal-banner text-white">
+        <div class="row align-items-center">
+            <!-- Left: Product Info -->
+            <div class="col-md-6 text-center">
+                <h3>🔥 Deal of the Day</h3>
+                <h4 class="text-warning">Samsung Galaxy A23</h4>
+                <p>Limited-time offer — Save ₦170,000 now!</p>
+                <p class="mb-2">Current Price: <strong>₦78,000</strong> <span
+                        class="text-decoration-line-through text-muted">₦95,000</span></p>
+                <p>Hurry! Offer ends in: <span id="dealCountdown" class="fw-bold"></span></p>
+                <button class="btn btn-warning mt-3">Grab the Deal</button>
+            </div>
+
+            <!-- Right: Image -->
+            <div class="col-md-6 text-center">
+                <img src="images/countdown.jpeg" alt="Samsung Galaxy A23" class="img-fluid rounded deal-image">
+            </div>
+        </div>
+    </div>
+
+
+
+    <!-- ABOUT  STORE-->
+    <div class="container py-5">
+        <!-- Store Overview -->
+        <section class="mb-5">
+            <h2> About ShopEasy</h2>
+            <p>ShopEase is your go-to destination for a seamless and secure online shopping experience. From top
+                electronics to stylish wearables, ShopEase connects you with premium brands like Samsung, Apple, Xiaomi,
+                Oraimo, and more — all with verified sellers, fair pricing, and lightning-fast delivery.</p>
+        </section>
+
+        <!-- Product Categories -->
+        <section class="mb-5">
+            <h3> Product Categories</h3>
+            <p>Whether you're browsing for the latest smartphone or upgrading your tech setup, ShopEase offers a wide
+                range of categories to suit every need:</p>
+            <ul>
+                <li>Smartphones & Tablets</li>
+                <li>Phone Accessories & Chargers</li>
+                <li>Wearables & Smartwatches</li>
+                <li>Audio Devices: Earbuds, Speakers & Headphones</li>
+                <li>Power Banks & Cables</li>
+            </ul>
+        </section>
+
+        <!-- Official Stores Highlight -->
+        <section class="mb-5">
+            <h3> Official Stores</h3>
+            <p>Enjoy peace of mind by shopping directly from brand-authorized stores such as:</p>
+            <ul>
+                <li>Samsung Nigeria</li>
+                <li>Apple Certified Partners</li>
+                <li>Xiaomi Flagship Store</li>
+                <li>Oraimo Official Store</li>
+            </ul>
+            <p>These stores guarantee genuine products, factory warranties, and exclusive deals throughout the year.</p>
+        </section>
+
+        <!-- ADS -->
+        <div class="container py-5 ad-section text-white mb-5">
+            <div class="row align-items-center bg-dark rounded p-4 shadow">
+                <!-- Left: Promo Text -->
+                <div class="col-md-7">
+                    <h3 class="text-warning">📣 Limited-Time Partner Promo</h3>
+                    <p class="mb-3">
+                        Get exclusive discounts from our premium partners: Oraimo, Xiaomi, and Samsung Nigeria.
+                        Shop original gadgets with up to <strong>70% off</strong> — only this weekend!
+                    </p>
+                    <a href="#" class="btn btn-warning">Explore Partner Deals</a>
+                </div>
+
+                <!-- Right: Brand Logos or Ad Image -->
+                <div class="col-md-5 text-center pb-3">
+                    <img src="images/ads pics.png" alt="Promo Banner" class="img-fluid rounded"
+                        style="max-height: 250px;">
+                </div>
+            </div>
+        </div>
+
+        <!-- Customer Experience -->
+        <section class="mb-5 mt-5">
+            <h3> Why Customers Love ShopEase</h3>
+            <p>ShopEase isn’t just about convenience — it’s about confidence. Customers choose us for:</p>
+            <ul>
+                <li>Secure payments and multiple payment options</li>
+                <li>Efficient nationwide delivery</li>
+                <li>Easy return policies</li>
+                <li>Real-time product filtering and smart search</li>
+            </ul>
+        </section>
+
+        <!-- Call to Action -->
+        <section>
+            <h3> Start Shopping Today</h3>
+            <p>Create your account, explore trending deals, and shop like a pro with ShopEase. Whether you're buying for
+                yourself or gifting someone special, we've got just what you need!</p>
+        </section>
+    </div>
+
+
+    <!-- GET UPDATES -->
+    <div class="container-fluid py-5 promo-section text-white">
+        <div class="row align-items-center">
+
+            <!-- Column 1: Shop Logo -->
+            <div class="col-md-4 text-center">
+                <img src="images/logo456.png" alt="ShopEase Logo" class="img-fluid mb-2" style="max-height: 90px;">
+            </div>
+
+            <!-- Column 2: Newsletter Signup -->
+            <div class="col-md-4">
+                <h5> Subscribe for Updates</h5>
+                <form>
+                    <input type="email" class="form-control mb-2" placeholder="Enter your email">
+                    <div class="form-check mb-2">
+                        <input type="checkbox" class="form-check-input" id="legalCheck">
+                        <label class="form-check-label" for="legalCheck">I agree to the <a href="#">terms &
+                                conditions</a></label>
+                    </div>
+                    <button class="btn btn-warning w-100">Subscribe</button>
+                </form>
+            </div>
+
+            <!-- Column 3: Store App Download -->
+            <div class="col-md-4 text-center">
+                <h5> Get Our Mobile App</h5>
+                <p>Shop faster with our mobile app:</p>
+                <div class="d-flex justify-content-center gap-3">
+                    <a href="#" class="store"><img src="images/Google-Play-Store.jpg" alt="Play Store"
+                            style="height:15px; width: 20px;"> Google play</a>
+                    <a href="#" class="store"><img src="images/apple logo.jpeg" alt="App Store"
+                            style="height:15px; width: 20px;"> Apple Store</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials -->
+    <div class="container py-5">
+        <h2 class="text-center mb-4"> Customer Testimonials</h2>
+
+        <div id="testimonialCarousel" class="carousel slide" data-bs-interval="false">
+            <div class="carousel-inner">
+
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“ShopEasy made online shopping feel personal. Got my Xiaomi
+                                        phone in just 2 days. Super reliable!”</p>
+                                    <h6 class="text-warning mt-3">- Ada O., Abuja</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“I love how easy it is to search and filter products. The
+                                        AirPods I got are 100% original!”</p>
+                                    <h6 class="text-warning mt-3">- Victor M., Enugu</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“My Oraimo smartwatch works great and the customer service was
+                                        super helpful. Definitely coming back.”</p>
+                                    <h6 class="text-warning mt-3">- Tolu B., Lagos</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“Fast delivery and quality packaging. I’ll be telling friends
+                                        about ShopEase!”</p>
+                                    <h6 class="text-warning mt-3">- Daniel E., Uyo</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“From payment to pickup — smooth experience. I even got a
+                                        discount code for next time.”</p>
+                                    <h6 class="text-warning mt-3">- Faith N., Port Harcourt</h6>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-4">
+                            <div class="card h-100 shadow testimonial-card">
+                                <div class="card-body">
+                                    <p class="card-text">“Helpful support and fair pricing. It feels good to shop from a
+                                        Nigerian-based platform!”</p>
+                                    <h6 class="text-warning mt-3">- Henry A., Benin City</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+
+
+
+    <!--  Tabbed Buyer Guide -->
+    <div class="tab-container">
+        <div class="tabs">
+            <button class="tab active" onclick="showTab('smartwatches')">Smartwatches </button>
+            <button class="tab" onclick="showTab('earbuds')">Earbuds </button>
+            <button class="tab" onclick="showTab('powerbanks')">Power Banks </button>
+            <button class="tab" onclick="showTab('laptops')">Laptops </button>
+        </div>
+
+        <!--  Smartwatches -->
+        <div class="tab-content active" id="smartwatches">
+            <h2>Smartwatch Guide </h2>
+            <p>Looking for a stylish and functional smartwatch under ₦100,000?</p>
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Battery</th>
+                        <th>Features</th>
+                        <th>Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Xiaomi Band 6</td>
+                        <td>₦14,500</td>
+                        <td>14 days</td>
+                        <td>Sleep tracking, heart rate</td>
+                        <td>Fitness beginners</td>
+                    </tr>
+                    <tr>
+                        <td>Oraimo SmartWatch Pro</td>
+                        <td>₦28,000</td>
+                        <td>10 days</td>
+                        <td>SpO2, step counter</td>
+                        <td>Budget shoppers</td>
+                    </tr>
+                    <tr>
+                        <td>Apple Watch SE</td>
+                        <td>₦95,000</td>
+                        <td>18 hours</td>
+                        <td>GPS, fall detection</td>
+                        <td>iPhone users</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!--  Earbuds -->
+        <div class="tab-content" id="earbuds">
+            <h2>Earbuds Guide </h2>
+            <p>Jam in traffic or take calls on the go—top wireless picks!</p>
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Battery</th>
+                        <th>Features</th>
+                        <th>Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Xiaomi Wireless Earbuds</td>
+                        <td>₦8,500</td>
+                        <td>5 hrs + case</td>
+                        <td>Noise reduction</td>
+                        <td>Budget users</td>
+                    </tr>
+                    <tr>
+                        <td>AirPods Pro</td>
+                        <td>₦48,000</td>
+                        <td>6 hrs + case</td>
+                        <td>ANC, spatial audio</td>
+                        <td>Apple fans</td>
+                    </tr>
+                    <tr>
+                        <td>Samsung Galaxy Buds</td>
+                        <td>₦35,000</td>
+                        <td>8 hrs + case</td>
+                        <td>Ambient mode</td>
+                        <td>Commuters</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!--  Power Banks -->
+        <div class="tab-content" id="powerbanks">
+            <h2>Power Bank Guide </h2>
+            <p>Stay charged wherever you are with these top picks.</p>
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Capacity</th>
+                        <th>Ports</th>
+                        <th>Best For</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Oraimo Power Bank 20k</td>
+                        <td>₦5,800</td>
+                        <td>20,000mAh</td>
+                        <td>Dual USB</td>
+                        <td>Long trips</td>
+                    </tr>
+                    <tr>
+                        <td>Xiaomi Power Bank 10k</td>
+                        <td>₦9,500</td>
+                        <td>10,000mAh</td>
+                        <td>USB-C + USB-A</td>
+                        <td>Backup</td>
+                    </tr>
+                    <tr>
+                        <td>Samsung Fast Charger</td>
+                        <td>₦6,000</td>
+                        <td>Unknown</td>
+                        <td>Fast Charge</td>
+                        <td>Quick top-ups</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Laptops -->
+        <div class="tab-content" id="laptops">
+            <h2>Laptop Guide </h2>
+            <p>Work, creativity, or gaming—your perfect device awaits.</p>
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Price</th>
+                        <th>Specs</th>
+                        <th>Use Case</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>HP Pavilion 15</td>
+                        <td>₦285,000</td>
+                        <td>Intel i5, 8GB RAM</td>
+                        <td>Students & Office</td>
+                    </tr>
+                    <tr>
+                        <td>HP Spectre x360</td>
+                        <td>₦520,000</td>
+                        <td>Intel i7, 16GB RAM</td>
+                        <td>Creative professionals</td>
+                    </tr>
+                    <tr>
+                        <td>HP Omen Gaming</td>
+                        <td>₦740,000</td>
+                        <td>Intel i7, RTX GPU</td>
+                        <td>Gamers</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+
+
+
+    <!-- CONTACT SECTION -->
+    <div class="container-fluid py-4">
+        <div class="call-box text-center">
+            <span class="call-icon"><i class="fas fa-phone"></i></span>
+            <span class="call-text fw-bold">CALL TO ORDER:</span>
+            <span class="call-number text-warning ms-2">0700 900 1234</span>
+        </div>
+    </div>
+
+
+    <!-- STORE PRODUCTS -->
+    <div class="container py-5 all-products text-white">
+        <h2 class="text-dark mb-4 text-center"><i class="fa-solid fa-cart-shopping"></i> All Store Products</h2>
+        <div class="row g-4">
+
+            <!-- Product Card -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Galaxy A10</a>
+                </div>
+            </div>
+
+            <!-- Repeat for each product -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">iPhone 13 Pro</a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">AirPods Pro</a>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Wireless Earbuds</a>
+                </div>
+            </div>
+            <!-- Product 4 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple Watch SE</a>
+                </div>
+            </div>
+
+            <!-- Product 5 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Tab A7</a>
+                </div>
+            </div>
+
+            <!-- Product 6 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Mi Watch</a>
+                </div>
+            </div>
+
+            <!-- Product 7 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">HP EliteBook G8</a>
+                </div>
+            </div>
+
+            <!-- Product 8 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">AirPods Max</a>
+                </div>
+            </div>
+
+            <!-- Product 9 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Poco X5</a>
+                </div>
+            </div>
+
+            <!-- Product 10 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple USB-C Cable</a>
+                </div>
+            </div>
+
+            <!-- Product 11 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Galaxy Buds</a>
+                </div>
+            </div>
+
+            <!-- Product 12 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Oraimo Power Bank</a>
+                </div>
+            </div>
+
+            <!-- Product 13 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Galaxy Watch 5</a>
+                </div>
+            </div>
+
+            <!-- Product 14 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple MagSafe Wallet</a>
+                </div>
+            </div>
+
+            <!-- Product 15 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Band 6</a>
+                </div>
+            </div>
+
+            <!-- Product 16 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Fast Charger</a>
+                </div>
+            </div>
+
+            <!-- Product 17 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">iPhone SE (2022)</a>
+                </div>
+            </div>
+
+            <!-- Product 18 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Smart Band 7</a>
+                </div>
+            </div>
+
+            <!-- Product 19 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Silicone Case</a>
+                </div>
+            </div>
+            <!-- Product 20 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple AirPods 3</a>
+                </div>
+            </div>
+
+            <!-- Product 21 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Oraimo Necklace 4</a>
+                </div>
+            </div>
+
+            <!-- Product 22 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">HP Envy 13</a>
+                </div>
+            </div>
+
+            <!-- Product 23 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Galaxy S24</a>
+                </div>
+            </div>
+
+            <!-- Product 24 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Pad 6</a>
+                </div>
+            </div>
+
+            <!-- Product 25 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">iPhone 15</a>
+                </div>
+            </div>
+
+            <!-- Product 26 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple AirTags (4-Pack)</a>
+                </div>
+            </div>
+
+            <!-- Product 27 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Galaxy Tab S6 Lite</a>
+                </div>
+            </div>
+
+            <!-- Product 28 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">HP DeskJet Printer 2320</a>
+                </div>
+            </div>
+
+            <!-- Product 29 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi TV Stick 4K</a>
+                </div>
+            </div>
+
+            <!-- Product 30 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple AirPods Max</a>
+                </div>
+            </div>
+
+            <!-- Product 31 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Mi Router 4A</a>
+                </div>
+            </div>
+
+            <!-- Product 32 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">HP Backpack</a>
+                </div>
+            </div>
+
+            <!-- Product 33 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Apple Lightning Cable</a>
+                </div>
+            </div>
+
+            <!-- Product 34 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Oraimo SmartWatch Pro</a>
+                </div>
+            </div>
+
+            <!-- Product 35 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Clear Cover</a>
+                </div>
+            </div>
+
+            <!-- Product 36 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Redmi Buds 4</a>
+                </div>
+            </div>
+
+            <!-- Product 37 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">JBL Go 3 Speaker</a>
+                </div>
+            </div>
+
+            <!-- Product 38 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">HP Omen Gaming Mouse</a>
+                </div>
+            </div>
+
+            <!-- Product 39 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Xiaomi Bluetooth Speaker</a>
+                </div>
+            </div>
+
+            <!-- Product 40 -->
+            <div class="col-md-3 col-sm-6">
+                <div class="product-card">
+                    <a href="#" class="product-link">Samsung Wireless Charger</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+    </div>
+
+
+
+    <!-- FOOTER -->
+    <footer class="shop-footer py-5 text-white">
+        <div class="container">
+            <div class="row gy-5">
+
+                <!-- Column 1: About ShopEase -->
+                <div class="col-md-3">
+                    <h5> About ShopEasy</h5>
+                    <p>ShopEase is Nigeria's fast-growing eCommerce platform, offering curated deals, official brand
+                        stores, and trustworthy delivery. Our mission is to simplify shopping and empower customers with
+                        quality choices.</p>
+                </div>
+
+                <!-- Column 2: Customer Support -->
+                <div class="col-md-3">
+                    <h5> Customer Support</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Order Tracking</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                        <li><a href="#">Delivery Information</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 3: Popular Categories -->
+                <div class="col-md-3">
+                    <h5> Popular Categories</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#">Phones & Tablets</a></li>
+                        <li><a href="#">Accessories</a></li>
+                        <li><a href="#">Wearables</a></li>
+                        <li><a href="#">Smart Gadgets</a></li>
+                        <li><a href="#">Gift Cards</a></li>
+                    </ul>
+                </div>
+
+                <!-- Column 4: Newsletter Signup -->
+                <div class="col-md-3">
+                    <h5> Stay in the Loop</h5>
+                    <p>Subscribe for flash deals, launch alerts, and store news.</p>
+                    <form>
+                        <input type="email" class="form-control mb-2" placeholder="Your email">
+                        <button class="btn btn-warning w-100 mb-2">Subscribe</button>
+                    </form>
+                    <small>By subscribing, you agree to our <a href="#">Privacy Policy</a>.</small>
+                </div>
+            </div>
+
+            <hr class="border-light my-4">
+
+            <div class="row align-items-center">
+                <!-- Social & Legal -->
+                <div class="col-md-6">
+                    <p class="mb-1">&copy; 2025 ShopEasy Nigeria. All rights reserved.</p>
+                    <p class="mb-0"><a href="#">Terms of Service</a> | <a href="#">Privacy Policy</a></p>
+                </div>
+                <!-- Social Links -->
+                <div class="col-md-6 text-md-end">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                </div>
+
+            </div>
+        </div>
+        <button id="backToTop" class="back-to-top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+    </footer>
+
+
+
+
+    <!-- Bootstrap JS Bundle (includes Popper) -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- TYPED JS -->
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const searchInput = document.getElementById("searchBox");
+            const productCards = document.querySelectorAll(".product-card");
+
+            function filterProducts() {
+                const keyword = searchInput.value.toLowerCase().trim();
+
+                productCards.forEach(card => {
+                    const name = card.dataset.name.toLowerCase();
+                    card.style.display = name.includes(keyword) ? "block" : "none";
+                });
+            }
+
+            searchInput.addEventListener("input", filterProducts);
+        });
+    </script>
+
+    <script>
+
+        const typed = new Typed('.multiple-text', {
+            strings: [' Good Day To You Sir/Ma', 'Welcome To ShopEasy', 'How May We Be Of Service', 'We Have All You Need 😁',],
+            typeSpeed: 70,
+            backSpeed: 70,
+            backDelay: 1000,
+            loop: true,
+        });
+
+    </script>
+
+    <script>
+        window.onload = function () {
+            document.querySelectorAll('body').forEach(el => {
+                el.classList.add('slide-in-on-load');
+            });
+        };
+    </script>
+
+    <script>
+        window.onload = function () {
+            document.querySelectorAll('.slide-in-on-load').forEach(el => {
+                el.classList.add('slide-in-on-load');
+            });
+        };
+    </script>
+
+    <script>
+        const countdownDate = new Date("Aug 29, 2025 23:59:59").getTime();
+
+        const updateCountdown = () => {
+            const now = new Date().getTime();
+            const gap = countdownDate - now;
+
+            if (gap < 0) {
+                document.getElementById("time-remaining").innerHTML = "Deal ended ⌛";
+                return;
+            }
+
+            const days = Math.floor(gap / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((gap % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((gap % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((gap % (1000 * 60)) / 1000);
+
+            document.getElementById("time-remaining").innerHTML =
+                `${days}d ${hours}h ${minutes}m ${seconds}s`;
+        };
+
+        setInterval(updateCountdown, 1000);
+    </script>
+
+
+    <script>
+        function showTab(id) {
+            const tabs = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.tab-content');
+
+            tabs.forEach(tab => tab.classList.remove('active'));
+            contents.forEach(content => content.classList.remove('active'));
+
+            document.querySelector(`[onclick="showTab('${id}')"]`).classList.add('active');
+            document.getElementById(id).classList.add('active');
+        }
+    </script>
+
+
+</body>
+
+</html>
